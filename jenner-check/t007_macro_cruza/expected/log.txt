@@ -1,0 +1,102 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA does not exist.
+NOTE: Library ALURA assigned path=./_mock_alura.
+NOTE: DATA alura.cadastro_cliente_v3
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente_v3 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA alura.operacoes_201710
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote alura.operacoes_201710 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA alura.operacoes_201711
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote alura.operacoes_201711 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA alura.operacoes_201712
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote alura.operacoes_201712 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=alura.operacoes_201710
+
+NOTE: PROC CONTENTS completed: 2 observations, 5 variables
+NOTE: PROC CONTENTS data=alura.operacoes_201711
+
+NOTE: PROC CONTENTS completed: 2 observations, 5 variables
+NOTE: PROC CONTENTS data=alura.operacoes_201712
+
+NOTE: PROC CONTENTS completed: 3 observations, 5 variables
+NOTE: PROC SQL 
+
+NOTE: Table operacoes_2017T4 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA operacoes_2017T4
+
+
+NOTE: Read 2 rows from alura.operacoes_201710.
+NOTE: Read 2 rows from alura.operacoes_201711.
+NOTE: Read 3 rows from alura.operacoes_201712.
+NOTE: Wrote operacoes_2017T4 (7 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CADASTRO_CLIENTE_JOGOS_2017T4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table operacoes_2017T4_consolidada created.
+NOTE: PROC SQL statement used.
+NOTE: DATA operacoes_201710_consolidada operacoes_201711_consolidada operacoes_201712_consolidada
+
+NOTE: Multi-output DATA step splits stream into: operacoes_201710_consolidada operacoes_201711_consolidada operacoes_201712_consolidada
+
+NOTE: Read 7 rows from operacoes_2017T4_consolidada.
+NOTE: Wrote operacoes_201710_consolidada (2 rows, 4 columns).
+NOTE: Wrote operacoes_201711_consolidada (2 rows, 4 columns).
+NOTE: Wrote operacoes_201712_consolidada (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table cadastro_cliente_jogos_201710 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table cadastro_cliente_jogos_201711 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table cadastro_cliente_jogos_201712 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=cadastro_cliente_jogos_201710
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: PROC PRINT data=cadastro_cliente_jogos_201711
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: PROC PRINT data=cadastro_cliente_jogos_201712
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

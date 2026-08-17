@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T16:47:00Z",
+  "_captured_run_id": "r_5210636b649549b99adfbe382def4f7b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table operacoes_2017T4 created.",
+    "NOTE: Table operacoes_2017T4_consolidada created.",
+    "NOTE: Table cadastro_cliente_jogos_201710 created.",
+    "NOTE: Table cadastro_cliente_jogos_201711 created.",
+    "NOTE: Table cadastro_cliente_jogos_201712 created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

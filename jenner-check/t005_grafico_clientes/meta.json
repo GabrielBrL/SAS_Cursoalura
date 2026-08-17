@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_grafico_clientes",
+  "source_file": "Criando um grafico de clientes e estado.sas",
+  "source_blob_sha": "a9e3b02762960f411ee15db17249c140a892435e",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "Builds cadastro_cliente_v3 with a formatted Estado label and an intck age, then PROC SGPLOT draws a vbar of customers per state and a histogram of ages, followed by PROC UNIVARIATE. Original LIBNAME pointed at a local course folder; swapped for a 12-row inline sample of estado/nascimento. The source script's 'Estado = put(...)' assignment was missing its terminating semicolon (a genuine bug in the original file, confirmed by SAS 9.4's statement-termination rule in the Language Reference); restored the semicolon since that is required syntax, not a logic change."
+}

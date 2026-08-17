@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cruza_sql",
+  "source_file": "Cruza as informações da tabela cliente e a base de operações utilizando SQL.sas",
+  "source_blob_sha": "e59573752100efb1f175ec611e0d5704bf251d4d",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "PROC SQL left join of a customer table to a per-CPF aggregate of a rentals table, matching a punctuated CPF (customer side) against a numeric CPF root (operations side) via input(substr(cpf,1,11), COMMAX11.0), with a sum(CASE WHEN ... > 30 or ... > 0 THEN 0 ELSE 1 END) validity flag. Original LIBNAME pointed at a local course folder and read alura.cadastro_cliente_v3 / alura.operacoes_201709; swapped for inline samples with matching CPF roots and DATA_RETIRADA/DATA_RETORNO dates. Kept the script's final, most complete query (writing alura.CADASTRO_CLIENTE_JOGOS) and dropped two earlier throwaway re-runs of the same join the original file also leaves in as scratch work."
+}

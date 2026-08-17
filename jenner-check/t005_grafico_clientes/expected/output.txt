@@ -1,0 +1,83 @@
+                                       Quantidade de clientes por estado e idade.
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+estado    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+
+                                   Cumulative    Cumulative
+Idade    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+20               1      8.33            1         8.33
+21               2     16.67            3        25.00
+23               1      8.33            4        33.33
+24               1      8.33            5        41.67
+26               2     16.67            7        58.33
+27               1      8.33            8        66.67
+28               1      8.33            9        75.00
+31               1      8.33           10        83.33
+36               1      8.33           11        91.67
+46               1      8.33           12       100.00
+                                           Quantidade de clientes por estado.
+
+                                       Quantidade de clientes por faixa de idade.
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Idade
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                       27.416667    Sum Observations          329.000000
+Std Deviation               7.415688    Variance                   54.992424
+Skewness                    1.612525    Kurtosis                    2.833854
+Uncorrected SS           9625.000000    Corrected SS              604.916667
+Coeff Variation            27.048101    Std Error Mean              2.140725
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      27.416667  Std Deviation   7.415688
+Median    26.000000  Variance       54.992424
+Mode      21.000000  Range          26.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      20.000000
+1%          20.000000
+5%          20.000000
+10%         21.000000
+25% Q1      22.000000
+50% Median  26.000000
+75% Q3      29.500000
+90%         36.000000
+95%         46.000000
+99%         46.000000
+100% Max    46.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+20.000000         4  27.000000         6
+21.000000         2  28.000000        12
+21.000000         7  31.000000         9
+23.000000        11  36.000000         5
+24.000000        10  46.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.80719    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+

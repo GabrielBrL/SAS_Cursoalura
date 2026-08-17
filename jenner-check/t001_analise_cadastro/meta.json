@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_analise_cadastro",
+  "source_file": "Analise da base de cadastro e clientes.sas",
+  "source_blob_sha": "504e12c09be27ce7f939a73f47ad644f4224fa2a",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "PROC CONTENTS/PRINT/FREQ + a DATA step flagging launches (>201606) and high price (>100), then rename/label into cadastro_produto_v2. Original LIBNAME pointed at a local course folder (/home/u59047362/AluraPlay); swapped for inline datalines matching the columns the script reads (nome, sexo, genero, plataforma, data, preco)."
+}

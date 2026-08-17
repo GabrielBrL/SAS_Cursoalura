@@ -1,0 +1,9 @@
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+Estado            Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Grande SP                 3     30.00            3        30.00
+Interior SP               1     10.00            4        40.00
+Minas Gerais              2     20.00            6        60.00
+Demais Estados            4     40.00           10       100.00

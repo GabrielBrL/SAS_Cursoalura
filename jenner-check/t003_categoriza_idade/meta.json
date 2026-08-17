@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_categoriza_idade",
+  "source_file": "Categoriza a variavel idade.sas",
+  "source_blob_sha": "479ab136be6c8dbcf98b1164e6028166e40964e1",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "PROC RANK buckets idade into 5 quantile groups, PROC SORT + PROC SUMMARY roll up min/max per bucket, then PROC SQL rebuilds the same summary as a labeled table. Original LIBNAME pointed at a local course folder and read alura.cadastro_cliente_v3; swapped for a 20-row inline idade sample spanning the customer age range. Added one closing PROC PRINT of the PROC SQL result so the run shows the labeled output, not just NOTEs; the RANK/SORT/SUMMARY/SQL logic is unmodified."
+}

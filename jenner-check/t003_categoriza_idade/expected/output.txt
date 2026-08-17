@@ -1,0 +1,19 @@
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+FAIXA_IDADE    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      4     20.00            4        20.00
+1                      4     20.00            8        40.00
+2                      4     20.00           12        60.00
+3                      4     20.00           16        80.00
+4                      4     20.00           20       100.00
+
+Faixa_Idade  Quantidade  Minimo  Maximo
+-----------  ----------  ------  ------
+          0           4      19      25
+          1           4      26      33
+          2           4      34      43
+          3           4      45      52
+          4           4      55      64
+
