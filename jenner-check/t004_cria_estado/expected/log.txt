@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA does not exist.
+NOTE: Library ALURA assigned path=./_mock_alura.
+NOTE: DATA alura.cadastro_cliente
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT estados_ defined (6 ranges).
+NOTE: DATA teste1
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente.
+NOTE: Wrote teste1 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: INFORMAT estadosnum_ defined (6 mappings)
+NOTE: FORMAT estadotxt_ defined (6 ranges).
+NOTE: DATA alura.cadastro_cliente_v2
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente.
+NOTE: Wrote alura.cadastro_cliente_v2 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

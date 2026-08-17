@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T16:41:00Z",
+  "_captured_run_id": "r_1105ab92c59f40bab9adc601cd3b39e1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table contratos_cpf created.",
+    "NOTE: Table cadastro_cliente_jogos created.",
+    "NOTE: Table contratos_validos_cpf created.",
+    "NOTE: Table alura.CADASTRO_CLIENTE_JOGOS created.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

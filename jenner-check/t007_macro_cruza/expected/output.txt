@@ -1,0 +1,79 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.operacoes_201710
+Observations:  2
+Variables:     5
+
+Variables (in creation order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----
+  1  safra           Num      8          
+  2  cpf             Num      8          
+  3  data_retirada   Num      8  DATE9.  
+  4  data_retorno    Num      8  DATE9.  
+  5  custo_reparo    Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.operacoes_201711
+Observations:  2
+Variables:     5
+
+Variables (in creation order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----
+  1  safra           Num      8          
+  2  cpf             Num      8          
+  3  data_retirada   Num      8  DATE9.  
+  4  data_retorno    Num      8  DATE9.  
+  5  custo_reparo    Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.operacoes_201712
+Observations:  3
+Variables:     5
+
+Variables (in creation order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----
+  1  safra           Num      8          
+  2  cpf             Num      8          
+  3  data_retirada   Num      8  DATE9.  
+  4  data_retorno    Num      8  DATE9.  
+  5  custo_reparo    Num      8          
+
+-------------------------------------------------------------------------------
+
+
+           cpf  Total_contratos_201710  Contratos_validos_201710
+--------------  ----------------------  ------------------------
+020.017.343-01                       1                         1
+437.566.711-51                       .                         .
+629.681.648-43                       .                         .
+
+           cpf  Total_contratos_201711  Contratos_validos_201711
+--------------  ----------------------  ------------------------
+020.017.343-01                       1                         1
+437.566.711-51                       .                         .
+629.681.648-43                       .                         .
+
+           cpf  Total_contratos_201712  Contratos_validos_201712
+--------------  ----------------------  ------------------------
+020.017.343-01                       1                         0
+437.566.711-51                       .                         .
+629.681.648-43                       .                         .
+

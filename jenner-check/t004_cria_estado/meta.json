@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cria_estado",
+  "source_file": "Cria a varialvel Estado no.sas no cadastro_cliente_v2.sas",
+  "source_blob_sha": "d1771f8e53faf6f42df3ee191119ab3264adb35c",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "Two custom PROC FORMAT blocks (a VALUE lookup and an INVALUE informat) derive an Estado (state) label from the first two digits of a Brazilian CEP postal code, using put(input(...)) and a chained INVALUE->VALUE format. Original LIBNAME pointed at a local course folder and read alura.cadastro_cliente; swapped for a 10-row inline sample of cpf/cep matching the columns the script's substr(cep,1,2) lookup reads."
+}

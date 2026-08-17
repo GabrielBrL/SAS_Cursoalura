@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_calcula_idade",
+  "source_file": "Calcula a idade do cliente.sas",
+  "source_blob_sha": "8dc91d1652973da5e960d8ed5dbb3d05564eca5a",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "Computes customer age with intck('YEAR', input(nascimento, YYMMDD10.), mdy(12,01,2017), 'c'). Original LIBNAME pointed at a local course folder; swapped for an inline cadastro_cliente_v2 sample carrying the same nascimento (birth date) column format the script expects."
+}

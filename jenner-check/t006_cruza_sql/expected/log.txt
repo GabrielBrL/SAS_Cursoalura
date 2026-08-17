@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA does not exist.
+NOTE: Library ALURA assigned path=./_mock_alura.
+NOTE: DATA alura.cadastro_cliente_v3
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente_v3 (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA alura.operacoes_201709
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote alura.operacoes_201709 (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table contratos_cpf created.
+NOTE: PROC SQL statement used.
+NOTE: DATA cad_cli_cpf_raiz
+
+
+NOTE: Read 5 rows from alura.cadastro_cliente_v3.
+NOTE: Wrote cad_cli_cpf_raiz (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table cadastro_cliente_jogos created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=alura.operacoes_201709
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: Table contratos_validos_cpf created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table alura.CADASTRO_CLIENTE_JOGOS created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=alura.CADASTRO_CLIENTE_JOGOS
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

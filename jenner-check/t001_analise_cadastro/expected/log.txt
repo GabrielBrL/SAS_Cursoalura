@@ -1,0 +1,79 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA does not exist.
+NOTE: Library ALURA assigned path=./_mock_alura.
+NOTE: DATA alura.cadastro_produto
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote alura.cadastro_produto (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA alura.cadastro_cliente
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=ALURA
+
+NOTE: 
+                       Directory
+
+       Libref             ALURA
+       Engine             V9
+       Physical Name      ././_mock_alura
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    CADASTRO_CLIENTE                 DATA
+       2    CADASTRO_PRODUTO                 DATA
+
+NOTE: PROC CONTENTS data=alura.cadastro_produto
+
+NOTE: PROC CONTENTS completed: 5 observations, 5 variables
+NOTE: PROC CONTENTS data=alura.cadastro_cliente
+
+NOTE: PROC CONTENTS completed: 5 observations, 2 variables
+NOTE: PROC PRINT data=alura.cadastro_produto
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC PRINT data=alura.cadastro_cliente
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA teste
+
+
+NOTE: Read 5 rows from alura.cadastro_produto.
+NOTE: Wrote teste (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=teste
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA alura.cadastro_produto_v2
+
+
+NOTE: Read 5 rows from teste.
+NOTE: Wrote alura.cadastro_produto_v2 (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=alura.cadastro_produto_v2
+
+NOTE: PROC CONTENTS completed: 5 observations, 7 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_cruza",
+  "source_file": "Macro variaveis e macro funções.sas",
+  "source_blob_sha": "8a8cafb2bfecd56404a397f414a4d7e16790ef41",
+  "source_commit": "c359516f7e4c369221c24c641a1c6550acdf1a99",
+  "notes": "The %MACRO cruza_clientes_jogos(safra) definition and its three calls (%cruza_clientes_jogos(201710/201711/201712)) build one quarter-specific join per month via a macro-generated PROC SQL statement referencing &safra in table names and column aliases. Original LIBNAME pointed at a local course folder and read alura.cadastro_cliente_v3 / alura.operacoes_2017{10,11,12}; swapped for inline samples with matching CPF roots across the three monthly rental tables. Macro definition, its three call sites, and the PROC SQL union/consolidation steps feeding it are unmodified."
+}

@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA does not exist.
+NOTE: Library ALURA assigned path=./_mock_alura.
+NOTE: DATA alura.cadastro_cliente_v2
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente_v2 (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT estados_ defined (6 ranges).
+NOTE: DATA alura.CADASTRO_CLIENTE_V3
+
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+
+NOTE: Read 12 rows from alura.CADASTRO_CLIENTE_V2.
+NOTE: Wrote alura.CADASTRO_CLIENTE_V3 (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Quantidade de clientes por estado e idade..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Quantidade de clientes por estado..
+NOTE: PROC SGPLOT data=alura.CADASTRO_CLIENTE_V3
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Quantidade de clientes por faixa de idade..
+NOTE: PROC SGPLOT data=alura.cadastro_cliente_v3
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC UNIVARIATE
